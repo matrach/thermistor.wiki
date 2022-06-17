@@ -11,7 +11,7 @@ nvidia-smi --query-gpu=timestamp,name,pci.bus_id,driver_version,pstate,pcie.link
 ```
 - List of all querable: `nvidia-smi --help-query-gpu`
 - streaming fan speed: `nvidia-smi --query-gpu=fan.speed --format=csv -l 5`
-- nvidia-settings seems to be able to do stuff not exposed in nvidia-smi (like fan speed setting, displaying in RPM, understanding multiple fans)
+- nvidia-settings seems to be able to do stuff not exposed in nvidia-smi (like fan speed setting, displaying in RPM, understanding multiple fans: `nvidia-settings -q GPUCurrentFanSpeedRPM`)
 
 
 TODO:
